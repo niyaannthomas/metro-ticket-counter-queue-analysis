@@ -70,7 +70,7 @@ Key calculations:
 👩‍💻 Project Contributors
 
 - Niya Ann Thomas
-- Aaron
+- Aaron Siby John
 
 🏁 Conclusion
 
